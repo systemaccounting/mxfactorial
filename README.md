@@ -1,6 +1,6 @@
 <p align="center"><a href="https://mxfactorial.video/" target="_blank"><img width="646" alt="systemaccounting" src="https://user-images.githubusercontent.com/12200465/127420506-ca214ea5-a05b-43a3-b23d-36297ac2adca.png"></p>
 
-[![contribute](https://img.shields.io/badge/contribute-paypal-brightgreen.svg)](https://www.paypal.com/paypalme/mxfactorial) [![Discord](https://img.shields.io/discord/1519537137727442985.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/A8y9CNSRKN)
+[![contribute](https://img.shields.io/badge/contribute-stripe-brightgreen.svg)](https://buy.stripe.com/7sY8wI7DVeCqh1X9y508g01) [![Discord](https://img.shields.io/discord/1519537137727442985.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/A8y9CNSRKN)
 
 a payment application intended for deployment by the united states treasury that eliminates monetary inflation, systemic default risk and the uncompetitive access to capital  
 
@@ -75,7 +75,7 @@ not until transactions are typed as [conserved](https://en.wikipedia.org/wiki/Co
 government is not above failure, nor is it entitled to steal from the private sector to conceal its failure. improving government depends on failure [predicting](https://en.wikipedia.org/wiki/Time_travel_debugging) the individuals and laws that must be replaced. flying a flag and demanding loyalty before this step is just misdirection
 
 **q.** what is a bank?  
-**a.** a lending business that receives government privilege in [12 U.S.C. § 1841(c)](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title12-section1841&num=0&edition=prelim) to subsidize its cost of raising capital by anticompetitively [bundling](https://en.wikipedia.org/wiki/Product_bundling) the services of 1) storing and 2) moving money with 3) offering loans:
+**a.** a lending business that receives government privilege in [12 U.S.C. § 1841(c)](https://uscode.house.gov/us/usc/t12/s1841/) to subsidize its cost of raising capital by anticompetitively [bundling](https://en.wikipedia.org/wiki/Product_bundling) the services of 1) storing and 2) moving money with 3) offering loans:
 
 >(c) Bank Defined.-For purposes of this chapter-  
 >&nbsp;&nbsp;&nbsp;(1) In general.-Except as provided in paragraph (2), the term "bank" means any of the following:  
@@ -620,7 +620,7 @@ private, receiving added value is sustained & acknowledged by sending value
 
 ### contribute
 
-**funds**: send from the [financial support](https://systemaccounting.nationbuilder.com/financial_endorsement) page
+**funds**: send from the [contribute](https://buy.stripe.com/7sY8wI7DVeCqh1X9y508g01) page
 
 **code**: create an issue with a "developer license request" title, negotiate rate, fork, then send pull requests
 
@@ -656,14 +656,7 @@ client (typescript, svelte, cloudfront/s3: demo web client targeting graphql)
 ```
 
 ### notebook
-access `./mxfactorial.ipynb` jupyter notebook locally:
-  ```
-  docker run \
-    --rm \
-    -p 8888:8888 \
-    -v $PWD/mxfactorial.ipynb:/home/jovyan/mxfactorial.ipynb \
-    jupyter/datascience-notebook
-  ```
+read the [`mxfactorial.ipynb`](https://github.com/systemaccounting/mxfactorial/blob/develop/mxfactorial.ipynb) jupyter notebook on github
 
 ### requirements
 - [wireframes](https://drive.google.com/folderview?id=0B9xlXsaN9dVQR1EyY3dQbnZ0aG8&usp=sharing)
