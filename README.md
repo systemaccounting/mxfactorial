@@ -59,7 +59,7 @@ not until transactions are typed as [conserved](https://en.wikipedia.org/wiki/Co
 **a.** money is accounting. when someone has a 5 in their pocket, it's because they had a credit of 5 and someone else had a debit of 5
 
 **q.** what does physics have to do with accounting?  
-**a.** recording transactions between users as debit-credit pairs enforces a conservation law on value. locking down the *'how to define and optimize the flow of goods and services?'* answer in a language that merges mathematical physics with computer science separates away the *social* from the science and the *political* from the economy—where [high risk](https://en.wikipedia.org/wiki/Student_loan_default_in_the_United_States) academia can no longer serve as a source of confusion, instability and justification for government failure. with macro**accounting** requiring economic resources to be described as *conserved*—and not just "scarce"—individuals stay clear of the many [schools of thought](https://en.wikipedia.org/wiki/Schools_of_economic_thought) indulged by the convenient handwaving of macroeconomics
+**a.** recording transactions between users as debit-credit pairs enforces a conservation law on value. locking down the *'how to define and optimize the flow of goods and services?'* answer in a language that merges mathematical physics with computer science separates away the *social* from the science, and the *political* from the economy, so [high risk](https://en.wikipedia.org/wiki/Student_loan_default_in_the_United_States) academia can no longer serve as a source of confusion, instability and justification for government failure. with macro**accounting** requiring economic resources to be described as *conserved*, and not just "scarce", individuals stay clear of the many [schools of thought](https://en.wikipedia.org/wiki/Schools_of_economic_thought) indulged by the convenient handwaving of macroeconomics
 
 **q.** what is the equation?  
 **a.** *u* = transactions per second, *w<sub>i</sub>* = value conserved per transaction, *Mx!* = value visible in a combinatorial game
@@ -94,7 +94,7 @@ government is not above failure, nor is it entitled to steal from the private se
         "price": 1000,
         "quantity": 1,
         "creditor": "Jane", // balance increases by 1000
-        "debtitor": "Jane's Employer", // balance decreases by 1000
+        "debitor": "Jane's Employer", // balance decreases by 1000
         "debitor_approval_time": "2021-01-01T12:00:00Z",
         "creditor_approval_time": "2021-01-01T12:05:00Z"
     },
@@ -104,7 +104,7 @@ government is not above failure, nor is it entitled to steal from the private se
         "price": 1000,
         "quantity": 1,
         "creditor": "Bank Of America", // balance increases by 1000
-        "debtitor": "Jane", // balance decreases by 1000
+        "debitor": "Jane", // balance decreases by 1000
         "debitor_approval_time": "2021-01-01T12:10:00Z",
         "creditor_approval_time": "2021-01-01T12:11:00Z"
     },
@@ -124,7 +124,7 @@ government is not above failure, nor is it entitled to steal from the private se
         "price": 1010,
         "quantity": 1,
         "creditor": "Bank Of America", // balance increases by 1010
-        "debtitor": "John the Borrower", // balance decreases by 1010
+        "debitor": "John the Borrower", // balance decreases by 1010
         "debitor_approval_time": "2022-01-01T12:00:00Z",
         "creditor_approval_time": "2022-01-01T12:01:00Z"
     },
@@ -134,7 +134,7 @@ government is not above failure, nor is it entitled to steal from the private se
         "price": 1000,
         "quantity": 1,
         "creditor": "Jane", // balance increases by 1000
-        "debtitor": "Bank Of America", // balance decreases by 1000
+        "debitor": "Bank Of America", // balance decreases by 1000
         "debitor_approval_time": "2022-01-01T12:10:00Z",
         "creditor_approval_time": "2022-01-01T12:11:00Z"
     }
@@ -148,7 +148,7 @@ government is not above failure, nor is it entitled to steal from the private se
 **a.** talk to a lending business
 
 **q.** and how do lending businesses raise money?  
-**a.** by publishing their performance. investors confidently supply capital to lending businesses when their accounting proves they can profitably buy and sell promissory notes. storing and moving money for the public is NOT relevant to finance and only a matter of security
+**a.** by publishing their performance. investors confidently supply capital to lending businesses when their accounting proves they can profitably buy and sell notes. storing and moving money for the public is NOT relevant to finance and only a matter of security
 
 **q.** but what if i don't want to publish my earnings?  
 **a.** publishing your earnings is not required but you won't attract capital. publishing profit signals to investors the demand for capital, or the supply of return, and invites competition from producers capable of lowering prices for consumers. indulging a fear of competition through secrecy weakens an economy and enables greed
@@ -157,7 +157,7 @@ government is not above failure, nor is it entitled to steal from the private se
 **a.** enforcing a conservation law on value privatizes the balance sheets of banks. central banks are not necessary when banks cannot include their balance sheets in the money supply
 
 **q.** what would happen to the money multiplier?  
-**a.** there's no such thing as the "money multiplier". this phrase is weasel wording for equating assets of different types. the private instrument used to measure value expected in the future is not equal to the public instrument used to measure value earned in the past: `bank note (risk > 0) != money (risk = 0)`. by defining value and liability as conserved, systemaccounting introduces a physics-based type system into finance that prevents such abuses
+**a.** there's no such thing as the "money multiplier". this phrase is weasel wording for equating assets of different types. the private instrument used to measure value expected in the future is not equal to the public instrument used to measure value earned in the past: `bank note (risk > 0) != money (risk = 0)`. equating future with past is an [acausal](https://gist.github.com/mxfactorial/88b519ce7e8c3ea55b4dc6dcc7d8cfe0) type error that redirects the negative feedback from lenders to consumers as inflation and guarantees ever increasing notes until systemic failure. systemaccounting protects the public by declaring conservation as a data type and applying it to transactions
 
 **q.** shouldn't money always be earning interest?  
 **a.** a free market does not require consuming financial risk
